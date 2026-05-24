@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>For My Papa</title>
+
+<style>
+
+body{
+background:linear-gradient(to bottom,#000428,#004e92);
+color:white;
+text-align:center;
+font-family:Arial;
+}
+
+h1{
+animation:fade 2s;
+}
+
+img{
+width:500px;
+height:500px;
+
+border-radius:20px;
+
+animation:zoom 3s infinite alternate;
+}
+
+button{
+
+padding:15px 25px;
+
+font-size:20px;
+
+border:none;
+
+border-radius:10px;
+
+cursor:pointer;
+
+animation:pulse 1.5s infinite;
+
+}
+
+#msg{
+
+font-size:35px;
+
+color:gold;
+
+opacity:0;
+
+transition:2s;
+
+}
+
+.show{
+
+opacity:1;
+
+}
+
+@keyframes fade{
+
+from{
+opacity:0;
+}
+
+to{
+opacity:1;
+}
+
+}
+
+@keyframes zoom{
+
+from{
+transform:scale(1);
+}
+
+to{
+transform:scale(1.08);
+}
+
+}
+
+@keyframes pulse{
+
+0%{
+transform:scale(1);
+}
+
+50%{
+transform:scale(1.1);
+}
+
+100%{
+transform:scale(1);
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<center>
+
+<h1>Dear Papa ❤️</h1>
+
+<h2>Thank You For Everything</h2>
+
+<img src="dad.jpg">
+
+<br><br>
+
+<button onclick="alert('I LOVE YOU PAPA ❤️')">
+
+Click here 
+
+</button>
+
+<p id="msg"></p>
+
+</center>
+
+<script>
+
+function showMessage(){
+
+document.getElementById("msg").innerHTML=
+"I LOVE YOU PAPA ❤️";
+
+document.getElementById("msg").classList.add("show");
+
+}
+
+</script>
+
+</body>
+
+</html>
+Your site is live at https://pgpcsendhwa-max.github.io/papa_surprise/
